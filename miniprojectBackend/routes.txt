@@ -1,0 +1,21 @@
+main route
+/api
+
+user route
+/api/users/:id
+/api/users/:id/jwtauth
+
+user login protected route
+/api/users/:id/assets
+/api/users/:id/assets?category=crepto
+/api/users/:id/assets?category=stock
+/api/users/:id/assets?category=MF
+
+
+
+news api that tell bullis and bearrish on scale of 5
+
+/api/news?today
+
+
+
